@@ -1,0 +1,22 @@
+[project]
+name = "project3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "einops>=0.8",
+    "jaxtyping>=0.3",
+    "matplotlib",
+    "numpy",
+    "regex>=2026.3.32",
+    "scipy",
+    "torch",
+    "tqdm>=4.67",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel",
+    "jupyterlab",
+]
